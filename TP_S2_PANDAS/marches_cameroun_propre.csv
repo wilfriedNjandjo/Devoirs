@@ -1,0 +1,81 @@
+mois,marche,produit,prix_fcfa,quantite,total,ecart_median_pct,tranche_prix,categorie_prix,ecart_abs
+Janvier 2024,New-Bell,Arachide (kg),524.0,8.0,4192.0,-15.07293354943274,Moyen,Moyen,15.07293354943274
+Mars 2024,Mfoundi,Poulet (kg),2445.0,23.0,56235.0,-5.961538461538462,Premium,Premium,5.961538461538462
+Janvier 2024,Marché Mvog-Mbi,Tomate (kg),260.0,24.0,6240.0,-2.2556390977443606,Bas,Bas,2.2556390977443606
+Février 2024,Mfoundi,Tomate (kg),272.0,30.0,8160.0,2.2556390977443606,Bas,Bas,2.2556390977443606
+Janvier 2024,Sandaga,Igname (kg),418.0,22.0,9196.0,-0.9478672985781991,Moyen,Moyen,0.9478672985781991
+Janvier 2024,New-Bell,Poulet (kg),2291.0,42.0,96222.0,-11.884615384615385,Premium,Premium,11.884615384615385
+Mars 2024,New-Bell,Poisson fumé (kg),2912.125,47.0,136869.875,0.0,Premium,Premium,0.0
+Mars 2024,Marché Mvog-Mbi,Igname (kg),477.0,22.0,10494.0,13.033175355450238,Moyen,Moyen,13.033175355450238
+Mars 2024,Marché Mvog-Mbi,Poulet (kg),2170.0,39.0,84630.0,-16.538461538461537,Premium,Premium,16.538461538461537
+Janvier 2024,New-Bell,Huile (1L),1423.0,9.0,12807.0,25.264084507042256,Élevé,Élevé,25.264084507042256
+Février 2024,Mfoundi,Huile (1L),1136.0,47.0,53392.0,0.0,Élevé,Élevé,0.0
+Janvier 2024,New-Bell,Plantain (kg),339.0,35.0,11865.0,0.0,Moyen,Moyen,0.0
+Février 2024,Mokolo,Igname (kg),426.0,2.0,852.0,0.9478672985781991,Moyen,Moyen,0.9478672985781991
+Février 2024,Sandaga,Igname (kg),325.0,18.0,5850.0,-22.985781990521325,Moyen,Moyen,22.985781990521325
+Février 2024,New-Bell,Huile (1L),1149.0,36.0,41364.0,1.1443661971830987,Élevé,Élevé,1.1443661971830987
+Janvier 2024,New-Bell,Igname (kg),473.0,21.0,9933.0,12.085308056872037,Moyen,Moyen,12.085308056872037
+Février 2024,Mfoundi,Poisson fumé (kg),2912.125,24.0,69891.0,0.0,Premium,Premium,0.0
+Janvier 2024,Mokolo,Huile (1L),1027.0,15.0,15405.0,-9.59507042253521,Élevé,Élevé,9.59507042253521
+Janvier 2024,Mokolo,Poulet (kg),2912.125,24.0,69891.0,12.004807692307692,Premium,Premium,12.004807692307692
+Mars 2024,New-Bell,Riz (1kg),563.0,17.0,9571.0,26.516853932584272,Moyen,Moyen,26.516853932584272
+Mars 2024,Marché Mvog-Mbi,Poisson fumé (kg),2912.125,5.0,14560.625,0.0,Premium,Premium,0.0
+Janvier 2024,Sandaga,Huile (1L),1399.0,9.0,12591.0,23.151408450704224,Élevé,Élevé,23.151408450704224
+Février 2024,New-Bell,Poisson fumé (kg),2912.125,23.0,66978.875,0.0,Premium,Premium,0.0
+Mars 2024,Mfoundi,Igname (kg),414.0,22.0,9108.0,-1.8957345971563981,Moyen,Moyen,1.8957345971563981
+Janvier 2024,Marché Mvog-Mbi,Tomate (kg),238.0,47.0,11186.0,-10.526315789473683,Bas,Bas,10.526315789473683
+Janvier 2024,Marché Mvog-Mbi,Igname (kg),435.0,14.0,6090.0,3.080568720379147,Moyen,Moyen,3.080568720379147
+Janvier 2024,Marché Mvog-Mbi,Arachide (kg),650.0,26.0,16900.0,5.348460291734198,Élevé,Élevé,5.348460291734198
+Janvier 2024,New-Bell,Huile (1L),1056.0,32.0,33792.0,-7.042253521126761,Élevé,Élevé,7.042253521126761
+Janvier 2024,Mokolo,Arachide (kg),602.0,30.0,18060.0,-2.4311183144246353,Élevé,Élevé,2.4311183144246353
+Mars 2024,Mfoundi,Poulet (kg),2755.0,0.0,0.0,5.961538461538462,Premium,Premium,5.961538461538462
+Mars 2024,Marché Mvog-Mbi,Poulet (kg),2600.0,2.0,5200.0,0.0,Premium,Premium,0.0
+Février 2024,Mfoundi,Huile (1L),1264.0,6.0,7584.0,11.267605633802818,Élevé,Élevé,11.267605633802818
+Février 2024,New-Bell,Plantain (kg),345.0,28.0,9660.0,1.7699115044247788,Moyen,Moyen,1.7699115044247788
+Janvier 2024,Mokolo,Riz (1kg),445.0,13.0,5785.0,0.0,Moyen,Moyen,0.0
+Mars 2024,Marché Mvog-Mbi,Riz (1kg),432.0,13.0,5616.0,-2.9213483146067416,Moyen,Moyen,2.9213483146067416
+Janvier 2024,Mfoundi,Riz (1kg),423.0,13.0,5499.0,-4.943820224719101,Moyen,Moyen,4.943820224719101
+Février 2024,Marché Mvog-Mbi,Poisson fumé (kg),2912.125,24.0,69891.0,0.0,Premium,Premium,0.0
+Janvier 2024,New-Bell,Riz (1kg),412.0,12.0,4944.0,-7.415730337078652,Moyen,Moyen,7.415730337078652
+Mars 2024,Sandaga,Igname (kg),368.0,49.0,18032.0,-12.796208530805686,Moyen,Moyen,12.796208530805686
+Mars 2024,Mokolo,Poisson fumé (kg),2912.125,2.0,5824.25,0.0,Premium,Premium,0.0
+Janvier 2024,Mfoundi,Plantain (kg),316.0,2.0,632.0,-6.784660766961652,Moyen,Moyen,6.784660766961652
+Février 2024,New-Bell,Poulet (kg),2912.125,32.0,93188.0,12.004807692307692,Premium,Premium,12.004807692307692
+Mars 2024,New-Bell,Arachide (kg),662.0,17.0,11254.0,7.293354943273905,Élevé,Élevé,7.293354943273905
+Février 2024,Mfoundi,Arachide (kg),632.0,11.0,6952.0,2.4311183144246353,Élevé,Élevé,2.4311183144246353
+Janvier 2024,Mokolo,Arachide (kg),556.0,6.0,3336.0,-9.886547811993516,Moyen,Moyen,9.886547811993516
+Mars 2024,Mfoundi,Poisson fumé (kg),2912.125,36.0,104836.5,0.0,Premium,Premium,0.0
+Mars 2024,Sandaga,Tomate (kg),280.0,20.0,5600.0,5.263157894736842,Bas,Bas,5.263157894736842
+Janvier 2024,New-Bell,Poisson fumé (kg),2912.125,39.0,113572.875,0.0,Premium,Premium,0.0
+Mars 2024,Mokolo,Huile (1L),1123.0,25.0,28075.0,-1.1443661971830987,Élevé,Élevé,1.1443661971830987
+Mars 2024,Sandaga,Huile (1L),1069.0,16.0,17104.0,-5.897887323943662,Élevé,Élevé,5.897887323943662
+Janvier 2024,Mokolo,Huile (1L),1076.0,48.0,51648.0,-5.28169014084507,Élevé,Élevé,5.28169014084507
+Janvier 2024,New-Bell,Igname (kg),464.0,9.0,4176.0,9.95260663507109,Moyen,Moyen,9.95260663507109
+Mars 2024,Marché Mvog-Mbi,Riz (1kg),545.0,3.0,1635.0,22.47191011235955,Moyen,Moyen,22.47191011235955
+Mars 2024,Mokolo,Plantain (kg),352.0,0.0,0.0,3.8348082595870205,Moyen,Moyen,3.8348082595870205
+Février 2024,New-Bell,Igname (kg),321.0,25.0,8025.0,-23.933649289099527,Moyen,Moyen,23.933649289099527
+Janvier 2024,Mokolo,Tomate (kg),228.0,46.0,10488.0,-14.285714285714285,Bas,Bas,14.285714285714285
+Février 2024,Sandaga,Huile (1L),1175.0,41.0,48175.0,3.433098591549296,Élevé,Élevé,3.433098591549296
+Janvier 2024,Mokolo,Plantain (kg),299.0,48.0,14352.0,-11.799410029498524,Bas,Bas,11.799410029498524
+Janvier 2024,Marché Mvog-Mbi,Plantain (kg),339.0,48.0,16272.0,0.0,Moyen,Moyen,0.0
+Mars 2024,Marché Mvog-Mbi,Plantain (kg),2912.125,22.0,64066.75,759.0339233038347,Premium,Premium,759.0339233038347
+Mars 2024,Mfoundi,Igname (kg),462.0,27.0,12474.0,9.47867298578199,Moyen,Moyen,9.47867298578199
+Janvier 2024,Sandaga,Tomate (kg),250.0,28.0,7000.0,-6.015037593984962,Bas,Bas,6.015037593984962
+Janvier 2024,Mokolo,Arachide (kg),535.0,48.0,25680.0,-13.290113452188008,Moyen,Moyen,13.290113452188008
+Mars 2024,New-Bell,Tomate (kg),276.0,17.0,4692.0,3.7593984962406015,Bas,Bas,3.7593984962406015
+Février 2024,New-Bell,Plantain (kg),354.0,6.0,2124.0,4.424778761061947,Moyen,Moyen,4.424778761061947
+Janvier 2024,New-Bell,Tomate (kg),295.0,29.0,8555.0,10.902255639097744,Bas,Bas,10.902255639097744
+Mars 2024,Mfoundi,Riz (1kg),592.0,33.0,19536.0,33.03370786516854,Moyen,Moyen,33.03370786516854
+Janvier 2024,Mfoundi,Plantain (kg),262.0,33.0,8646.0,-22.71386430678466,Bas,Bas,22.71386430678466
+Février 2024,Marché Mvog-Mbi,Poisson fumé (kg),2912.125,31.0,90275.875,0.0,Premium,Premium,0.0
+Mars 2024,Sandaga,Igname (kg),411.0,24.0,9864.0,-2.6066350710900474,Moyen,Moyen,2.6066350710900474
+Mars 2024,Sandaga,Huile (1L),1208.0,25.0,30200.0,6.338028169014084,Élevé,Élevé,6.338028169014084
+Janvier 2024,Mokolo,Huile (1L),1025.0,48.0,49200.0,-9.77112676056338,Élevé,Élevé,9.77112676056338
+Février 2024,Mfoundi,Arachide (kg),2912.125,35.0,101924.375,371.98136142625606,Premium,Premium,371.98136142625606
+Janvier 2024,Mokolo,Huile (1L),999.0,7.0,6993.0,-12.059859154929578,Élevé,Élevé,12.059859154929578
+Janvier 2024,New-Bell,Riz (1kg),438.0,8.0,3504.0,-1.5730337078651686,Moyen,Moyen,1.5730337078651686
+Mars 2024,New-Bell,Poisson fumé (kg),2912.125,28.0,81539.5,0.0,Premium,Premium,0.0
+Mars 2024,Sandaga,Huile (1L),1282.0,25.0,32050.0,12.852112676056338,Élevé,Élevé,12.852112676056338
+Février 2024,Mfoundi,Huile (1L),1136.0,22.0,24992.0,0.0,Élevé,Élevé,0.0
+Février 2024,New-Bell,Riz (1kg),564.0,43.0,24252.0,26.741573033707866,Moyen,Moyen,26.741573033707866
+Janvier 2024,Mfoundi,Plantain (kg),339.0,44.0,14916.0,0.0,Moyen,Moyen,0.0
