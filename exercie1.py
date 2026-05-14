@@ -227,20 +227,20 @@ logs = [
 # else:
 #      if t_charlie>t_alice:
 #           print("le plus actif est :Charlie")
-#      else:print("le plus actif est :Alice")
+      else:print("le plus actif est :Alice")
 
-# # Calculer la durée moyenne des sessions
-# moyenne_alice=total_alice/o_alice
-# print("la moyenne de alice est :",moyenne_alice)
+  Calculer la durée moyenne des sessions
+ moyenne_alice=total_alice/o_alice
+ print("la moyenne de alice est :",moyenne_alice)
 
-# moyenne_bob=total_bob/o_bob
-# print("la moyenne de alice est :",moyenne_alice)
+ moyenne_bob=total_bob/o_bob
+print("la moyenne de alice est :",moyenne_alice)
 
-# moyenne_charlie=total_charlie/o_charlie
-# print("la moyenne de alice est :",moyenne_alice)
+moyenne_charlie=total_charlie/o_charlie
+ print("la moyenne de alice est :",moyenne_alice)
 
-# Créer une liste triée des utilisateurs par temps passé
+Créer une liste triée des utilisateurs par temps passé
 
-# liste=sorted({"alice":"22","Bob":"24","Charlie":"14"})
+liste=sorted({"alice":"22","Bob":"24","Charlie":"14"})
 
-# print("la liste est :",liste)
+ print("la liste est :",liste)

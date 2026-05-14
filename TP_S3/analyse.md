@@ -1,19 +1,12 @@
-# Analyse : Espérance de vie en Afrique (1952-2007)
+# L’évolution de l’espérance de vie en Afrique (1952-2007)
 
 ## Tendance générale
-Entre 1952 et 2007, l'espérance de vie en Afrique a globalement augmenté,
-passant d'environ 39 ans à plus de 54 ans en moyenne. Cette progression
-reflète les avancées en matière de santé publique, d'accès aux soins et
-de lutte contre les maladies infectieuses sur le continent.
+Entre 1952 et 2007, les conditions de vie en Afrique se sont progressivement améliorées, et cela s’est ressenti sur l’espérance de vie des populations. En moyenne, les habitants du continent vivaient autour de 39 ans dans les années 1950, contre plus de 54 ans en 2007. Cette évolution est liée aux progrès réalisés dans les soins de santé, à une meilleure prévention des maladies et à un accès plus large aux traitements médicaux.
 
-## Exemple : Sénégal
-Le Sénégal illustre bien cette tendance positive. En 1952, l'espérance
-de vie y était d'environ 37 ans. En 2007, elle atteignait près de 63 ans,
-soit une progression de plus de 25 ans en 55 ans. Cette évolution traduit
-les efforts du pays en matière de santé maternelle et infantile.
+## Le cas du Sénégal
 
-## Nuances importantes
-Certains pays montrent des chutes brutales, notamment le Rwanda (génocide
-de 1994) et le Zimbabwe (crise économique et épidémie de VIH dans les
-années 1990-2000), ce qui rappelle que la progression n'est pas linéaire
-pour tous les pays.
+Le Sénégal représente bien cette évolution positive. En 1952, l’espérance de vie dans le pays était d’environ 37 ans. Plus de cinquante ans plus tard, elle atteignait presque 63 ans. Cette augmentation montre les efforts réalisés dans plusieurs domaines, notamment la santé des enfants, les campagnes de vaccination et l’amélioration des services médicau
+
+## Une évolution qui n’a pas toujours été simple
+Même si la tendance générale reste encourageante, certains pays ont connu des périodes très difficiles qui ont ralenti cette progression. Au Rwanda, par exemple, le génocide de 1994 a eu de lourdes conséquences sur la population. Le Zimbabwe, quant à lui, a été confronté à une grave crise économique ainsi qu’à l’épidémie du VIH/SIDA dans les années 1990 et 2000. Ces exemples montrent que l’espérance de vie ne dépend pas seulement des avancées médicales, mais aussi de la stabilité économique, politique et sociale d’un pays.
+
